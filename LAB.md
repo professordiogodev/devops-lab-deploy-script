@@ -28,6 +28,8 @@ Fork this repository, clone your fork, and run:
 ./setup.sh
 ```
 
+Run it **without** `sudo`.
+
 It prepares `~/deploy-lab` with:
 
 - `incoming/` : six built releases `v1.0.0` ... `v1.5.0`. **One of them is broken.**
